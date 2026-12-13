@@ -26,8 +26,7 @@ def home():
     return {"message": "Winter Health Guardian API is Live!"}
 
 @app.get("/health-alert/{city}")
-def get_health_alert(city: str):
-    # 1. शहर के नाम से Latitude और Longitude निकालना
+def get_health_alert(city: str):ा
     geo_host = ".".join(["geocoding-api", "open-meteo", "com"])
     geo_url = f"https://{geo_host}/v1/search?name={city}&count=1&language=en&format=json"
     geo_res = requests.get(geo_url).json()
@@ -40,7 +39,7 @@ def get_health_alert(city: str):
     lon = location["longitude"]
     city_name = location["name"]
 
-    # 2. लाइव तापमान और AQI निकालना
+    ा
     w_host = ".".join(["api", "open-meteo", "com"])
     weather_url = f"https://{w_host}/v1/forecast?latitude={lat}&longitude={lon}&current_weather=true"
 
@@ -50,7 +49,6 @@ def get_health_alert(city: str):
     temp = requests.get(weather_url).json()["current_weather"]["temperature"]
     aqi = requests.get(aqi_url).json()["current"]["us_aqi"]
 
-    # 3. सर्दियों के लिए स्मार्ट स्वास्थ्य सलाह (Alert Logic)
     advice = []
     if temp < 12:
         advice.append("Cold Wave Alert: Wear warm thermal layers and stay hydrated.")
