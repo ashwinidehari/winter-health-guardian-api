@@ -125,8 +125,8 @@ def get_ai_health_advice(city:str, condition:str="general health"):
     ai_url=f"https://{ai_host}/openai/v1/chat/completions"
 
     headers ={"Authorization": f"Bearer {api_key}","Content-Type":"application/json"}
-    models_res = requests.get(f"https://{ai_host}/openai/v1/models", headers=headers).json()
-    active_model = [m["id"] for m in models_res["data"] if "whisper" not in m["id"] and "guard" not in m["id"]][-1]
+    active_model = "openai/gpt-oss-20b"
+
 
 
 
