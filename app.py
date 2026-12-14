@@ -5,7 +5,7 @@ from pydantic import BaseModel
 import requests
 import os
 from dotenv import load_dotenv
-load_dotenv("winter-project/.env")
+load_dotenv()
 from import models
 from database import engine, SessionLocal
 
