@@ -6,7 +6,7 @@ import requests
 import os
 from dotenv import load_dotenv
 load_dotenv()
-from import models
+import models
 from database import engine, SessionLocal
 
 app = FastAPI(title="Winter Health & AQI Guardian API")
