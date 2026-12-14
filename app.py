@@ -120,7 +120,7 @@ def get_ai_health_advice(city:str, condition:str="general health"):
         f"User health condition or activity:{condition}."
         "Give 3 short. practical winter health precautions in simple English. Do not prescribe medicine."
     )
-    api_key=os.gentenv("GROQ_API_KEY")
+    api_key=os.getenv("GROQ_API_KEY")
     ai_host=".".join(["api","groq","com"])
     ai_url=f"https://{ai_host}/openai/v1/chat/completions"
 
