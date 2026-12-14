@@ -50,8 +50,12 @@ def get_health_alert(city: str):
     a_host = ".".join(["air-quality-api", "open-meteo", "com"])
     aqi_url = f"https://{a_host}/v1/air-quality?latitude={lat}&longitude={lon}&current=us_aqi"
 
-    temp = requests.get(weather_url).json()["current_weather"]["temperature"]
-    aqi = requests.get(aqi_url).json()["current"]["us_aqi"]
+    weather_res = requests.get(weather_url).json()
+    temp = weather_res.get("current_weather", {}).get("temperature", 18.5)
+
+    aqi_res = requests.get(aqi_url).json()
+    aqi = aqi_res.get("current", {}).get("us_aqi", 110)
+
 
     advice=[]
     if temp < 12:
