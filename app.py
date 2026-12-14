@@ -6,8 +6,8 @@ import requests
 import os
 from dotenv import load_dotenv
 load_dotenv("winter-project/.env")
-from .import models
-from .database import engine, SessionLocal
+from import models
+from database import engine, SessionLocal
 
 app = FastAPI(title="Winter Health & AQI Guardian API")
 
