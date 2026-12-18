@@ -4,8 +4,6 @@ A FastAPI backend service that checks real-time winter weather and air quality (
 
 ## Live Demo
 
-## Live Demo
-
 - **Primary Live Demo (AWS EC2):** http://13.201.224
 - **Backup Live Demo (Render):** https://onrender.com
 
