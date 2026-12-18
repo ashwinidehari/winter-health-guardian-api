@@ -4,8 +4,8 @@ A FastAPI backend service that checks real-time winter weather and air quality (
 
 ## Live Demo
 
-- **Primary Live Demo (AWS EC2):** http:// 13.201.224.38 /docs
-- **Backup Live Demo (Render):** https:// winter-health-guardian-api . onrender . com /docs
+- **Primary Live Demo (AWS EC2):** http://13.201.224.38/docs
+- **Backup Live Demo (Render):** https:// winter-health-guardian-api.onrender.com/docs
 
 *(Note: The primary server runs on AWS EC2 for instant response. If testing the Render backup link, the first request may take 30–50 seconds to wake up.)*
 
